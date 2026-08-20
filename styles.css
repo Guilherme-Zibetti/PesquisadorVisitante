@@ -1,0 +1,86 @@
+body {
+  padding-bottom: 110px;
+}
+
+.term-field {
+  min-width: 260px;
+  margin: 0 0 0 4px;
+  padding: 1px 4px;
+  color: #111;
+  background: #fff;
+  border: 0;
+  border-bottom: 1px solid #555;
+  border-radius: 0;
+  font: inherit;
+}
+
+.term-field:focus {
+  outline: 2px solid #315d8a;
+  outline-offset: 2px;
+}
+
+.term-field.wide {
+  min-width: min(540px, 65vw);
+}
+
+.form-actions {
+  display: flex;
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 10;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 14px max(20px, calc((100vw - 980px) / 2));
+  background: #fff;
+  border-top: 1px solid #aaa;
+  box-shadow: 0 -3px 14px rgba(0, 0, 0, .1);
+  font-family: Arial, sans-serif;
+}
+
+.form-actions p {
+  flex: 1;
+  margin: 0;
+  color: #333;
+  font-size: 10pt;
+}
+
+.form-actions button {
+  padding: 9px 15px;
+  color: #fff;
+  background: #174a75;
+  border: 1px solid #174a75;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.form-actions button:first-of-type {
+  color: #174a75;
+  background: #fff;
+}
+
+@media (max-width: 700px) {
+  .term-field,
+  .term-field.wide {
+    width: 100%;
+    min-width: 0;
+    margin: 5px 0 0;
+  }
+
+  .form-actions {
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  .form-actions p {
+    flex-basis: 100%;
+  }
+}
+
+@media print {
+  body { padding-bottom: 0; }
+  [data-form-ui="true"] { display: none !important; }
+}

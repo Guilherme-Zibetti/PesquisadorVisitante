@@ -15,7 +15,7 @@ O formulário permite gerar uma versão preenchida em **HTML** ou **PDF**.
 
 ## Como preencher o formulário
 
-1. Abra o arquivo `index.html` em um navegador ou acesse a página publicada no GitHub Pages.
+1. Acesse a página publicada no GitHub Pages em: [**Formulário do Termo para Pesquisador Visitante**](https://guilherme-zibetti.github.io/PesquisadorVisitante/).
 2. Preencha os campos da seção **Dados Pessoais do Solicitante**:
    - nome completo;
    - CPF ou passaporte;
@@ -99,3 +99,7 @@ Não é necessário instalar programas, dependências ou servidor web.
 
 - Confira a exatidão dos dados antes de gerar o documento.
 - O PDF deve ser revisado antes de ser encaminhado para assinatura.
+
+## Acessar o formulário
+
+[**Acessar o formulário do Termo para Pesquisador Visitante**](https://guilherme-zibetti.github.io/PesquisadorVisitante/)
